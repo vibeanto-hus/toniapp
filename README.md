@@ -40,6 +40,7 @@ Toni is a full CRM that actively works your pipeline:
 | Frontend | Next.js |
 | Database | Supabase + RLS from day 1 |
 | AI | Claude API + MCP tooling |
+| Platform Engineering | Backstage + Humanitec (in research) |
 | Infra | Vercel |
 | Built with | Claude Code + agentic orchestration |
 
